@@ -1,0 +1,271 @@
+{
+  "source": "https://atamansushi.ru/",
+  "cities": [
+    {
+      "id": 1,
+      "name": "Кемерово",
+      "slug": "atamansushi",
+      "minDeliverySum": 0,
+      "phonesUrban": [
+        "447-444"
+      ],
+      "phonesMobile": [
+        "+79627347444"
+      ],
+      "phonesHotline": [
+        ""
+      ],
+      "socials": {
+        "VK": [
+          "https://vk.com/ataman_sushi"
+        ],
+        "CLASSMATES": [],
+        "YOUTUBE": [],
+        "INSTAGRAM": [],
+        "TELEGRAM": [],
+        "WhatsApp": [],
+        "EMAIL": [
+          "ataman-sushi@mail.ru"
+        ]
+      },
+      "departments": [
+        {
+          "success": true,
+          "id": 157,
+          "name": "",
+          "address": "Московский проспект, 19",
+          "lat": 55.356419780934,
+          "lon": 86.156902573926,
+          "selfDelivery": true,
+          "restaurant": false,
+          "selfDeliveryDiscount": 10,
+          "restaurantDiscount": null,
+          "contacts": {
+            "email": "",
+            "phone": "89627347444",
+            "telegram": "",
+            "whatsapp": ""
+          },
+          "selfSubtypes": null,
+          "schedule": {
+            "raw": [
+              {
+                "day": 1,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              },
+              {
+                "day": 2,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              },
+              {
+                "day": 3,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              },
+              {
+                "day": 4,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              },
+              {
+                "day": 5,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              },
+              {
+                "day": 6,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              },
+              {
+                "day": 7,
+                "fullDay": false,
+                "start": "09:15",
+                "end": "22:00"
+              }
+            ],
+            "formatted": [
+              "с 09:15 до 22:00"
+            ]
+          },
+          "fullWorkDay": false,
+          "tags": [],
+          "workTime": [
+            "с 09:15 до 22:00"
+          ],
+          "workTimeRaw": [
+            {
+              "day": 1,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            },
+            {
+              "day": 2,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            },
+            {
+              "day": 3,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            },
+            {
+              "day": 4,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            },
+            {
+              "day": 5,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            },
+            {
+              "day": 6,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            },
+            {
+              "day": 7,
+              "fullDay": false,
+              "start": "09:15",
+              "end": "22:00"
+            }
+          ],
+          "isClosedNow": false
+        }
+      ],
+      "display_time_zone": "GMT+07:00",
+      "workTimeText": "09:00 – 22:00",
+      "hasDelivery": true,
+      "deliveryMap": "",
+      "deliveryMapNight": "",
+      "sub": [
+        "Кемерово",
+        "посёлок Металлплощадка",
+        "деревня Сухово",
+        "пос. Новостройка",
+        "Ягуново",
+        "Мозжуха",
+        "Пригородный",
+        "Ясногорский",
+        "Мазурово"
+      ],
+      "dependentLoc": [
+        {
+          "name": "Кемерово",
+          "lat": 55.355198,
+          "lon": 86.086847
+        },
+        {
+          "name": "посёлок Металлплощадка",
+          "lat": 55.320273,
+          "lon": 86.195319
+        },
+        {
+          "name": "деревня Сухово",
+          "lat": 55.355868,
+          "lon": 86.208479
+        },
+        {
+          "name": "пос. Новостройка",
+          "lat": 55.249859,
+          "lon": 86.220175
+        },
+        {
+          "name": "Ягуново",
+          "lat": 55.245265,
+          "lon": 86.009772
+        },
+        {
+          "name": "Мозжуха",
+          "lat": 55.419621,
+          "lon": 85.92074
+        },
+        {
+          "name": "Пригородный",
+          "lat": 55.349512,
+          "lon": 85.950321
+        },
+        {
+          "name": "Ясногорский",
+          "lat": 55.3443,
+          "lon": 85.891554
+        },
+        {
+          "name": "Мазурово",
+          "lat": 55.33148,
+          "lon": 85.891562
+        }
+      ],
+      "workTime": [
+        {
+          "day": 1,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        },
+        {
+          "day": 2,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        },
+        {
+          "day": 3,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        },
+        {
+          "day": 4,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        },
+        {
+          "day": 5,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        },
+        {
+          "day": 6,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        },
+        {
+          "day": 7,
+          "fullDay": true,
+          "start": null,
+          "end": null
+        }
+      ],
+      "camera": false,
+      "lat": 55.356419780934,
+      "lon": 86.156902573926,
+      "strings": {
+        "head": "Как подать ваш заказ?",
+        "delivery": "Доставить по адресу",
+        "self": "Упакуйте, заберу с собой",
+        "self_car": "Упакуйте, заберу с собой",
+        "hall": "Буду кушать в ресторане"
+      },
+      "currentTime": "2026-12-01T11:27:54+07:00"
+    }
+  ]
+}
