@@ -60,4 +60,4 @@ python main.py
 <a name="credits"></a>
 <h2>Создатели</h2>
 
-Андрей Сайгин ИИ-71 - [**GitHub**](https://github.com/SayGGGo).
+Андрей Сайгин ИИ-81 - [**GitHub**](https://github.com/SayGGGo).
